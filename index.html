@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Gabriel · Gestão de Projetos de TI</title>
+<meta name="claude:search" content="Landing page profissional de portfólio para gestão de projetos de TI e produto. Traz chamada principal com indicadores de antes e depois, pilares de atuação, cases em cards expansíveis, trajetória profissional em linha do tempo, ferramentas e formação, e um fechamento com chamada para contato. Visual grafite-azulado, areia e cinza com destaque âmbar.">
+<meta name="description" content="João Gabriel Ferreira: gestão de projetos de TI e produto, governança de entregas, engenharia de requisitos e integração de sistemas. Cases com indicadores de resultado.">
+<meta name="keywords" content="Gestão de projetos e portfólio, Product Management, Governança de TI, Gestão de backlog e roadmap, Engenharia de requisitos, Scrum, Kanban e SAFe, Métricas de fluxo (Lead Time, Throughput, WIP, CFD), OKRs, KPIs e NPS, Integração de sistemas (APIs REST e webhooks), Automação de processos, Gestão de stakeholders, Liderança de times e PDIs">
+<meta name="author" content="João Gabriel Ferreira">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="João Gabriel Ferreira · Gestão de Projetos de TI e Produto">
+<meta property="og:description" content="Cases com diagnóstico, intervenção e indicadores de resultado.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: executivo, técnico, confiante; prova antes de promessa.
+   IDEA: a landing page de um produto chamado "previsibilidade": promessa, prova (indicadores), recursos (pilares), cases, garantia (trajetória).
+   PICTURE: painel de indicadores antes/depois flutuando sobre a faixa marinho, com um selo de reconhecimento.
+   COLOUR+TYPE: paleta do João: grafite-azulado #273343 dominante, areia #D0CCC3 e cinzas #A8A8A8/#505052 de apoio, âmbar #D99951 como única cor de ação (tom #9a6024 para texto sobre claro); Red Hat Display 800 + Red Hat Text.
+   LAYOUT: hero dividido, faixa de prova, pilares em 4 colunas, cases em 3 cards, linha do tempo, ferramentas, processo, CTA final. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1d2633);--soft:light-dark(#f1efea,#232d3b);--card:light-dark(#ffffff,#273343);--ink:light-dark(#273343,#ebe8e2);--mute:light-dark(#505052,#A8A8A8);--line:light-dark(#dedad2,#3a4555);--navy:#273343;--navy2:#273343;--blue:light-dark(#273343,#D0CCC3);--hot:#D99951;--hot-t:light-dark(#9a6024,#D99951)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
+.eyebrow{color:var(--hot-t);font-weight:600;font-size:15px;margin:0 0 10px}
+.h2{font-size:clamp(30px,3.8vw,46px);max-width:22ch}.sub{color:var(--mute);max-width:62ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:8px;font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn.pri{background:#D99951;color:#273343;box-shadow:0 10px 24px #D9995140}.btn.pri:hover{transform:translateY(-2px)}
+.btn.sec{border:1px solid #D0CCC380;color:#fff}.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #D99951;outline-offset:3px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--navy) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14}
+.nav .wrap{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.logo{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;color:#fff;text-decoration:none;font-size:18px;margin-right:auto}
+.logo i{font-style:normal;color:#D99951}
+.nav a.l{color:#D0CCC3;text-decoration:none;font-size:15px;padding:10px 0}.nav a.l:hover{color:#fff}
+.nav .btn{min-height:40px;padding:8px 18px;font-size:15px}
+@media(max-width:760px){.nav a.l{display:none}.nav{position:static}}
+</style>
+<nav class="nav"><div class="wrap"><a class="logo" href="#top">João Gabriel<i>.</i></a><a class="l" href="#atuacao">Atuação</a><a class="l" href="#cases">Cases</a><a class="l" href="#trajetoria">Trajetória</a><a class="l" href="#metodo">Método</a><a class="btn pri" href="https://www.linkedin.com/in/joaogabrielf/">Fale comigo</a></div></nav>
+
+<style>
+.hero{background:radial-gradient(1100px 560px at 85% 8%,#505052 0,transparent 62%),linear-gradient(160deg,#1f2936 0,#273343 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -1px -10%;height:90px;background:var(--bg);clip-path:ellipse(60% 100% at 50% 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;position:relative;z-index:1;padding-bottom:40px}
+.badge{display:inline-block;padding:6px 14px;border-radius:999px;background:#ffffff10;border:1px solid #D0CCC340;color:#D0CCC3;font-size:14px;margin-bottom:20px}
+.hero h1{font-size:clamp(36px,5vw,60px);font-weight:800;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:#D99951}
+.hero .lead{color:#D0CCC3;font-size:18px;max-width:56ch;margin:22px 0 30px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.panel{position:relative;margin-top:28px;background:#1f2936f2;border:1px solid #ffffff1c;border-radius:16px;padding:clamp(20px,2.6vw,30px);box-shadow:0 30px 60px #0006}
+.panel h2{font-size:18px;color:#fff}.panel .key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#A8A8A8;margin:6px 0 12px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.metric{padding:11px 0;border-top:1px solid #ffffff14}.metric .t{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#D0CCC3;margin-bottom:5px}
+.metric .t span:last-child{color:#A8A8A8;white-space:nowrap}
+.bar{height:13px;border-radius:3px;margin:5px 0;display:flex;align-items:center}.bar .s{height:100%;border-radius:3px 0 0 3px}
+.bar .r{height:100%;border-radius:0 3px 3px 0;background:repeating-linear-gradient(135deg,#A8A8A866 0 4px,#A8A8A822 4px 8px)}
+.bar em{font-style:normal;font-size:13px;color:#fff;margin-left:8px;white-space:nowrap}
+.before .s{background:#A8A8A8}.after .s{background:#D99951;border-radius:3px;transform-origin:left;animation:grow 1.1s cubic-bezier(.2,.7,.2,1) both .3s}
+@keyframes grow{from{transform:scaleX(0)}}
+.seal{position:absolute;right:-14px;top:-34px;background:#D0CCC3;color:#273343;border-left:4px solid #D99951;border-radius:12px;padding:12px 16px;box-shadow:0 14px 30px #0005;max-width:230px;font-size:13px;line-height:1.35}
+.seal b{display:block;color:#273343;font-family:"Red Hat Display",system-ui,sans-serif;font-size:15px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.seal{position:static;margin-top:14px;max-width:none}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <span class="badge">Gestão de Projetos de TI · Product Management · Agilidade</span>
+      <h1>Projetos de software com <em>previsibilidade</em>, fluxo e resultado medido.</h1>
+      <p class="lead">Atuo na gestão de projetos e produtos de software de ponta a ponta (discovery, engenharia de requisitos, planejamento, governança de entregas e implantação), combinando base em engenharia de software, liderança de times e visão de produto. Os casos a seguir apresentam diagnóstico, intervenção e indicadores de resultado.</p>
+      <div class="ctas"><a class="btn pri" href="#cases">Ver os cases</a><a class="btn sec" href="https://www.linkedin.com/in/joaogabrielf/">Conectar no LinkedIn</a></div>
+    </div>
+    <div class="panel" aria-label="Indicadores de resultado antes e depois">
+      <h2>Indicadores de resultado</h2>
+      <div class="key"><span><i style="background:#A8A8A8"></i>Antes (tracejado = variação)</span><span><i style="background:#D99951"></i>Depois</span></div>
+      <div id="metrics"></div>
+      <div class="seal"><b>Reconhecimento institucional</b>pela automação de triagem e priorização de demandas no Cebraspe</div>
+    </div>
+  </div>
+</header>
+
+<style>
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}
+.proof{padding-top:20px}.proof b{display:block;font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,44px);color:var(--blue);line-height:1.1}
+.proof span{font-size:14px;color:var(--mute)}
+@media(max-width:720px){.proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="proof band" aria-label="Destaques"><div class="wrap"><div class="rv"><b>6 de 8</b><span>meses: prazo realizado frente ao previsto</span></div><div class="rv"><b>38</b><span>colaboradores em gestão compartilhada com a coordenação</span></div><div class="rv"><b>6</b><span>integrantes na squad sob liderança direta</span></div><div class="rv"><b>4</b><span>áreas de negócio com processos redesenhados</span></div></div></section>
+
+<style>
+.pillars{background:var(--soft)}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 22px;transition:transform .25s,box-shadow .25s}
+.pl:hover{transform:translateY(-4px);box-shadow:0 18px 36px #27334320}
+.pl svg{width:44px;height:44px;padding:9px;border-radius:10px;background:color-mix(in srgb,var(--hot) 18%,transparent);stroke:var(--hot-t);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pl h3{font-size:19px;margin:16px 0 8px}.pl p{margin:0;color:var(--mute);font-size:15px}
+.skills{list-style:none;padding:0;margin:34px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{font-size:14px;padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+@media(max-width:980px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="pillars band" id="atuacao"><div class="wrap">
+  <p class="eyebrow">Atuação</p>
+  <h2 class="h2">Da estratégia de produto à entrega em produção.</h2>
+  <p class="sub">Quatro frentes que combino para transformar demandas dispersas em um fluxo de entrega previsível e mensurável.</p>
+  <div class="pgrid"><div class="pl rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/></svg><h3>Gestão de projetos e portfólio</h3><p>Planejamento por capacidade, gestão de riscos e dependências, governança de entregas e comunicação com stakeholders.</p></div><div class="pl rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg><h3>Gestão de produto</h3><p>Discovery, gestão de backlog e roadmap, priorização por valor de negócio e critérios de aceite verificáveis.</p></div><div class="pl rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg><h3>Engenharia e integração</h3><p>Integração de sistemas via APIs REST e webhooks, automação de processos e base sólida em desenvolvimento full stack.</p></div><div class="pl rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c.8-3.3 3.2-5 6-5s5.2 1.7 6 5M15 15.2c2.6-.5 4.8.8 5.6 3.8"/></svg><h3>Liderança de times</h3><p>Liderança formal de squads, 1:1, PDIs, capacitação técnica e evolução da maturidade ágil.</p></div></div>
+  <ul class="skills" aria-label="Competências-chave"><li>Gestão de projetos e portfólio</li><li>Product Management</li><li>Governança de TI</li><li>Gestão de backlog e roadmap</li><li>Engenharia de requisitos</li><li>Scrum, Kanban e SAFe</li><li>Métricas de fluxo (Lead Time, Throughput, WIP, CFD)</li><li>OKRs, KPIs e NPS</li><li>Integração de sistemas (APIs REST e webhooks)</li><li>Automação de processos</li><li>Gestão de stakeholders</li><li>Liderança de times e PDIs</li></ul>
+</div></section>
+
+<style>
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px;align-items:start}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 30px #27334314}
+.cc-top{background:linear-gradient(150deg,#273343,#505052);color:#fff;padding:24px 24px 22px}
+.cc-tag{margin:0 0 8px;color:#D99951;font-weight:600;font-size:14px}.cc h3{font-size:21px;color:#fff}
+.cc-meta{margin:10px 0 0;color:#D0CCC3;font-size:13px}
+.cc-kpi{padding:20px 24px 4px}.cc-kpi b{display:block;font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;font-size:34px;color:var(--hot-t);line-height:1.1}
+.cc-kpi span{color:var(--mute);font-size:14px}
+.cc-list{margin:10px 0 0;padding:0 24px 0 44px;font-size:15px}.cc-list li{margin:5px 0}.cc-list li::marker{color:var(--blue)}
+details{border-top:1px solid var(--line);margin-top:18px}
+summary{cursor:pointer;list-style:none;padding:16px 24px;font-weight:600;color:var(--blue);display:flex;justify-content:space-between;align-items:center;min-height:48px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:22px;line-height:1}details[open] summary::after{content:"−"}
+.dt{padding:0 24px 22px;font-size:15px}.dt h4{font-size:15px;color:var(--blue);margin:16px 0 6px}.dt h4.hot{color:var(--hot-t)}
+.dt p{margin:0}.dt ul{margin:0;padding-left:18px}.dt li{margin:4px 0}
+.cc:has(details[open]){grid-column:1/-1}
+.cc:has(details[open]) .dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px}
+.res{background:var(--soft);border-left:3px solid var(--hot);border-radius:0 8px 8px 0;padding:2px 16px 12px;margin-top:16px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}th{background:var(--navy2);color:#fff;text-align:left;font-weight:600;padding:9px 11px}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:600;color:var(--blue)}tbody tr:nth-child(even){background:var(--soft)}
+.scroll{overflow-x:auto}
+@media(max-width:980px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:760px){.cc:has(details[open]) .dg{grid-template-columns:1fr}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-weight:600}}
+</style>
+<section class="band" id="cases"><div class="wrap">
+  <p class="eyebrow">Cases</p>
+  <h2 class="h2">Diagnóstico, intervenção e indicador de resultado.</h2>
+  <p class="sub">Cada case pode ser aberto por completo, com contexto, diagnóstico inicial, ações e impacto por área.</p>
+  <div class="cgrid">
+<article class="cc rv" id="meta-telecom">
+  <div class="cc-top">
+    <p class="cc-tag">Caso 1</p>
+    <h3>Reestruturação de governança, fluxo de entrega e produto em projeto em execução</h3>
+    <p class="cc-meta">Coordenador de TI e Produto · Meta Telecom · fev/2026 a nov/2026 · squad de 6 pessoas</p>
+  </div>
+  <div class="cc-kpi"><b>6 de 8</b><span>meses: projeto concluído antes do prazo</span></div>
+  <ul class="cc-list"><li>Throughput 60–80 → 90 itens/quinzena</li><li>Daily 45–60 → 20 min</li><li>4 áreas integradas via API</li></ul>
+  <details><summary>Ver o case completo</summary><div class="dt"><h4>Contexto</h4><p>Assumi simultaneamente a coordenação de TI e a gestão de produto de uma operação de telecomunicações, com um projeto em execução e prazo estimado de oito meses. A atuação nas duas frentes permitiu integrar engenharia de software, gestão de pessoas e visão de produto em uma única estratégia.</p><div class="dg"><div><h4>Diagnóstico inicial</h4><ul><li>Ausência de gestão de backlog: a priorização era definida individualmente pelos desenvolvedores, sem critério de valor de negócio ou prazo.</li><li>Entregas sem cadência definida e sem compromisso de prazo.</li><li>Ausência de padrões de desenvolvimento e de boas práticas de engenharia.</li><li>Alto volume de trabalho em andamento (WIP) sem conclusão, comprometendo a estabilidade e a maturidade do sistema.</li><li>Baixa rastreabilidade: status das demandas dessincronizado entre Jira e GitLab.</li><li>Cerimônias pouco eficientes: dailys de 45 minutos a 1 hora.</li></ul></div><div><h4>Intervenção</h4><ul><li>Estruturei, no primeiro mês, o processo de gestão do trabalho: fluxo, automações e capacitação do time em Scrum.</li><li>Integrei Jira e GitLab com transição automática de status a partir da atividade de desenvolvimento, garantindo rastreabilidade e reduzindo o tempo de análise das demandas.</li><li>Assumi a gestão e a priorização do backlog, com critérios de valor e prazos definidos.</li><li>Implantei o refinamento antecipado: cada sprint passou a ser analisada uma semana antes do início, com dúvidas e dependências resolvidas antes do desenvolvimento (Definition of Ready).</li><li>Adotei entrega incremental por módulo, com critério de pronto (Definition of Done) aplicado ao módulo completo, limitando o trabalho em andamento.</li><li>Reestruturei as dailys com foco em impedimentos e timebox de 20 minutos.</li><li>Conduzi a integração via API do sistema interno com as plataformas das áreas comercial, logística e financeira.</li><li>Desenvolvi dashboards de gestão com métricas de fluxo, KPIs e NPS, com acompanhamento por time.</li><li>Documentei processos operacionais (gestão de linhas e titularidade), requisitos funcionais, regras de negócio, histórias de usuário e critérios de aceite.</li><li>Exerci liderança formal da squad (1:1, PDIs, feedback contínuo e capacitação); participei do PI Planning e conduzi System Demos (SAFe).</li></ul></div></div><div class="res"><h4 class="hot">Resultados</h4><ul><li>Throughput: de 30–40 itens por sprint semanal (60–80 por quinzena) para 90 itens por sprint quinzenal.</li><li>Duração da daily: de 45–60 minutos para 20 minutos, com o time completo.</li><li>Prazo: projeto em execução concluído em 6 meses, frente aos 8 previstos.</li><li>Qualidade: maior estabilidade do sistema, com módulos entregues completos, e aumento da satisfação de usuários e clientes.</li><li>Maturidade: evolução acelerada da maturidade ágil do time.</li></ul></div><h4>Evolução do produto por área</h4><div class="scroll"><table class="stack"><thead><tr><th>Área</th><th>Cenário anterior</th><th>Solução implantada</th><th>Impacto</th></tr></thead><tbody><tr><td data-l="Área">Comercial</td><td data-l="Cenário anterior">Cadastro de clientes, pedidos de compra, substituições e rotinas administrativas em duas plataformas, com dupla digitação.</td><td data-l="Solução implantada">Integração via API entre as plataformas, com lançamento único.</td><td data-l="Impacto">Eliminação da redundância de cadastro e maior eficiência no atendimento.</td></tr><tr><td data-l="Área">Logística</td><td data-l="Cenário anterior">Pedidos registrados no sistema interno e reprocessados manualmente no Melhor Envio.</td><td data-l="Solução implantada">Integração via API com o Melhor Envio: emissão de envios a partir do sistema interno.</td><td data-l="Impacto">Redução de retrabalho e maior qualidade operacional na entrega.</td></tr><tr><td data-l="Área">Financeiro</td><td data-l="Cenário anterior">Processo de cobrança manual.</td><td data-l="Solução implantada">Implantação do ERP Omie integrado via API: faturamento automático a cada pedido de compra.</td><td data-l="Impacto">Mitigação de gargalos e de cobranças indevidas.</td></tr><tr><td data-l="Área">Gestão</td><td data-l="Cenário anterior">Indicadores sem visão consolidada.</td><td data-l="Solução implantada">Dashboards dinâmicos com métricas de fluxo, KPIs e NPS.</td><td data-l="Impacto">Visibilidade centralizada e acompanhamento do desempenho por time.</td></tr></tbody></table></div><h4>Artefatos disponíveis</h4><p>Arquitetura das integrações e da automação Jira–GitLab, dashboards de gestão, fluxos de processo, histórias de usuário com critérios de aceite, painel de métricas de fluxo e roteiro de System Demo.</p></div></details>
+</article>
+<article class="cc rv" id="cebraspe">
+  <div class="cc-top">
+    <p class="cc-tag">Caso 2</p>
+    <h3>Automação da triagem e priorização de demandas em portfólio multiprojetos</h3>
+    <p class="cc-meta">Assistente de Suporte ao Negócio · Cebraspe · jul/2022 a mai/2025 · equipe de 38 colaboradores</p>
+  </div>
+  <div class="cc-kpi"><b>3 h → 50 min</b><span>no tempo de planejamento</span></div>
+  <ul class="cc-list"><li>Integração via webhook entre 4 ferramentas</li><li>Priorização automática por data-alvo</li><li>Reconhecimento institucional</li></ul>
+  <details><summary>Ver o case completo</summary><div class="dt"><h4>Contexto</h4><p>Banca organizadora de concursos públicos, com portfólio de projetos de TI vinculado ao calendário dos certames e múltiplas frentes em execução simultânea. As demandas entravam por canais distintos e passavam por triagem, priorização e distribuição manuais.</p><div class="dg"><div><h4>Solução técnica</h4><ul><li>Desenvolvi uma integração orientada a eventos (webhook) entre Zoho, Trello, Microsoft Teams e Outlook.</li><li>Implementei a classificação automática das demandas por tipo e por projeto.</li><li>Defini regras de priorização automática baseadas na data-alvo de entrega.</li></ul></div><div><h4>Gestão de pessoas e interface com o negócio</h4><ul><li>Atuei em gestão compartilhada com a coordenação de uma equipe de 38 colaboradores: onboarding e capacitação de novos integrantes, apoio à interpretação de requisitos funcionais e definição de prioridades e responsáveis por entrega.</li><li>Atuei como interface entre áreas de negócio, áreas parceiras e desenvolvimento, conduzindo o levantamento e a documentação de requisitos.</li><li>Executei testes funcionais (QA) de validação de requisitos antes da liberação.</li><li>Prestei serviços de gestão de TI para múltiplos projetos simultâneos, com controle de demandas, entregas e prazos.</li><li>Mapeei gargalos no fluxo e propus melhorias de processo.</li></ul></div></div><div class="res"><h4 class="hot">Resultados</h4><ul><li>Tempo de planejamento: de 2–3 horas para 30–50 minutos, conforme o volume de demandas.</li><li>Maior acurácia do planejamento, com priorização orientada por data-alvo em substituição à triagem manual.</li><li>Reconhecimento institucional pela solução implementada.</li></ul></div><h4>Artefatos disponíveis</h4><p>Arquitetura da integração e das regras de priorização, documentação de requisitos e roteiros de teste.</p></div></details>
+</article>
+<article class="cc rv" id="edencode">
+  <div class="cc-top">
+    <p class="cc-tag">Caso 3 · projeto autoral</p>
+    <h3>Produto de gestão financeira: concepção, arquitetura e desenvolvimento</h3>
+    <p class="cc-meta">Projeto próprio · desenvolvimento individual · EdenCode · out/2025 a nov/2026</p>
+  </div>
+  <div class="cc-kpi"><b>Ponta a ponta</b><span>da visão de produto ao código</span></div>
+  <ul class="cc-list"><li>Visão e escopo documentados</li><li>Arquitetura e requisitos</li><li>Desenvolvimento full stack individual</li></ul>
+  <details><summary>Ver o case completo</summary><div class="dt"><h4>Contexto</h4><p>Produto de gestão financeira pessoal concebido para atender a uma necessidade real de controle financeiro não coberta pelas ferramentas disponíveis. O ciclo completo de produto foi conduzido de forma individual, da concepção à entrega.</p><div class="dg"><div><h4>Atuação</h4><ul><li>Definição e documentação da visão de produto: problema, objetivos e escopo da primeira versão.</li><li>Engenharia de requisitos: requisitos funcionais, requisitos técnicos e regras de negócio.</li><li>Arquitetura da solução e planejamento incremental das entregas, priorizadas por valor.</li><li>Desenvolvimento full stack com Node.js, Java, Spring, Angular, React, PostgreSQL, SQL e APIs REST.</li></ul></div></div><div class="res"><h4 class="hot">Resultados</h4><ul><li>Produto entregue, atendendo à necessidade que motivou sua concepção.</li></ul></div><h4>Competências evidenciadas</h4><p>Ownership de ponta a ponta do ciclo de vida do produto (visão, requisitos, arquitetura, planejamento e entrega), as mesmas etapas que conduzo à frente de times.</p></div></details>
+</article>
+  </div>
+</div></section>
+
+<style>
+.tl-band{background:var(--soft)}
+.tl{list-style:none;margin:40px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:170px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:40px;padding:0 0 30px;position:relative}
+.tl li::before{content:"";position:absolute;left:164px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--hot);box-shadow:0 0 0 5px var(--soft)}
+.tl time{font-size:14px;color:var(--mute);text-align:right;padding-top:2px;white-space:nowrap}
+.tl b{font-family:"Red Hat Display",system-ui,sans-serif;font-size:19px}.tl .co{color:var(--blue);font-weight:600;margin-left:8px}
+.tl p{margin:4px 0 0;color:var(--mute);font-size:15px;max-width:70ch}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.edu div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}.edu b{display:block;color:var(--blue)}
+@media(max-width:700px){.tl::before{left:6px}.tl li{grid-template-columns:1fr;gap:2px;padding-left:30px}.tl li::before{left:0}.tl time{text-align:left}.edu{grid-template-columns:1fr}}
+</style>
+<section class="tl-band band" id="trajetoria"><div class="wrap">
+  <p class="eyebrow">Trajetória</p>
+  <h2 class="h2">Do desenvolvimento à liderança de projetos e produto.</h2>
+  <ol class="tl"><li class="rv"><time>fev/2026 – nov/2026</time><div><b>Coordenador de TI e Produto</b><span class="co">Meta Telecom</span><p>Coordenação de TI e gestão de produto, liderança formal de squad, governança de entregas e integrações.</p></div></li><li class="rv"><time>out/2025 – nov/2026</time><div><b>Engenheiro de Software</b><span class="co">EdenCode</span><p>Desenvolvimento e evolução de aplicações, definição de requisitos e planejamento das entregas.</p></div></li><li class="rv"><time>mai/2025 – dez/2025</time><div><b>Engenheiro de Software Pleno</b><span class="co">OneFactory</span><p>Aplicações web com Next.js, React, TypeScript e Node.js; refinamento e planejamento de sprints com o PO.</p></div></li><li class="rv"><time>jul/2022 – mai/2025</time><div><b>Assistente de Suporte ao Negócio</b><span class="co">Cebraspe</span><p>Gestão de TI em múltiplos projetos, gestão compartilhada de equipe de 38 pessoas e automação da priorização.</p></div></li></ol>
+  <div class="edu">
+    <div class="rv"><b>Pós-graduação em Engenharia de Software</b>Faculdade Líbano · concluída em dez/2026</div>
+    <div class="rv"><b>Pós-graduação em Inteligência Artificial</b>Faculdade Líbano · concluída em dez/2026</div>
+    <div class="rv"><b>Análise e Desenvolvimento de Sistemas</b>Cruzeiro do Sul · concluída em dez/2025</div>
+  </div>
+</div></section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.tg h3{font-size:16px;color:var(--blue);margin-bottom:12px}.tg ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.tg li{font-size:14px;padding:5px 11px;border-radius:6px;background:var(--soft);border:1px solid var(--line)}
+.steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps li{border-top:3px solid var(--hot);padding-top:14px}
+.steps b{display:block;font-family:"Red Hat Display",system-ui,sans-serif;font-size:16px;margin-bottom:6px}.steps span{font-size:14px;color:var(--mute)}
+@media(max-width:980px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.tgrid,.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="metodo"><div class="wrap">
+  <p class="eyebrow">Ferramentas e método</p>
+  <h2 class="h2">Práticas de gestão apoiadas por dados e automação.</h2>
+  <div class="tgrid"><div class="tg rv"><h3>Gestão e governança</h3><ul><li>Jira</li><li>Azure DevOps</li><li>Confluence</li><li>MS Project</li><li>Microsoft 365</li></ul></div><div class="tg rv"><h3>Agilidade e métricas</h3><ul><li>Scrum</li><li>Kanban</li><li>SAFe (PI Planning, System Demo)</li><li>Lead Time</li><li>Throughput</li><li>WIP</li><li>CFD</li><li>OKRs</li><li>KPIs</li><li>NPS</li></ul></div><div class="tg rv"><h3>Engenharia</h3><ul><li>Node.js</li><li>Java</li><li>Spring</li><li>Angular</li><li>React</li><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li><li>SQL</li><li>APIs REST</li></ul></div><div class="tg rv"><h3>Integrações implantadas</h3><ul><li>Jira ↔ GitLab</li><li>Zoho</li><li>Trello</li><li>Microsoft Teams</li><li>Outlook</li><li>ERP Omie</li><li>Melhor Envio</li></ul></div></div>
+  <ol class="steps"><li class="rv"><b>Discovery e definição do problema</b><span>Discovery com usuários, gestores e áreas de negócio antes da definição da solução.</span></li><li class="rv"><b>Engenharia de requisitos</b><span>Regras de negócio, histórias de usuário e critérios de aceite verificáveis.</span></li><li class="rv"><b>Planejamento baseado em capacidade</b><span>Escopo e prazos definidos a partir de capacidade, riscos e dependências.</span></li><li class="rv"><b>Garantia de qualidade</b><span>Testes, homologação e transição estruturada para sustentação.</span></li><li class="rv"><b>Gestão orientada a dados</b><span>Lead Time, Throughput, WIP, CFD, OKRs, KPIs e NPS.</span></li><li class="rv"><b>Desenvolvimento de pessoas</b><span>1:1, PDIs, feedback contínuo e capacitação técnica.</span></li></ol>
+</div></section>
+
+<style>
+.cta{background:linear-gradient(140deg,#1f2936,#273343 55%,#505052);color:#fff;text-align:center}
+.cta h2{font-size:clamp(30px,4vw,48px);font-weight:800;max-width:24ch;margin:0 auto}
+.cta p{color:#D0CCC3;max-width:60ch;margin:18px auto 30px}
+.cta .ctas{justify-content:center}
+.foot{background:#1d2633;color:#A8A8A8;font-size:14px;padding:22px max(5vw,16px)}
+.foot .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.foot a{color:#D0CCC3}
+</style>
+<section class="cta band" id="contato"><div class="wrap">
+  <h2>Disponível para liderar projetos de TI e produto.</h2>
+  <p>Disponível para detalhar os casos e apresentar os artefatos (fluxos de processo, histórias de usuário, arquitetura das integrações e dashboards) em entrevista.</p>
+  <div class="ctas"><a class="btn pri" href="https://www.linkedin.com/in/joaogabrielf/">Conversar no LinkedIn</a><a class="btn sec" href="#cases">Rever os cases</a></div>
+</div></section>
+<footer class="foot"><div class="wrap"><span>© 2026 João Gabriel Ferreira · Gestão de Projetos de TI e Produto</span><a href="https://www.linkedin.com/in/joaogabrielf/">linkedin.com/in/joaogabrielf</a></div></footer>
+
+<script>
+{
+  const M=[
+    {t:'Duração da daily',w:'Meta Telecom',max:60,b:[45,60],a:20,bl:'45–60 min',al:'20 min'},
+    {t:'Tempo de planejamento',w:'Cebraspe',max:180,b:[120,180],a:50,bl:'2–3 h',al:'30–50 min'},
+    {t:'Throughput quinzenal (itens)',w:'Meta Telecom',max:90,b:[60,80],a:90,bl:'60–80',al:'90'},
+    {t:'Prazo: previsto × realizado',w:'Meta Telecom',max:8,b:[8,8],a:6,bl:'8 meses',al:'6 meses'}
+  ];
+  const pct=(v,m)=>(v/m*100*0.76).toFixed(1);
+  document.getElementById('metrics').innerHTML=M.map(m=>`<div class="metric"><div class="t"><span>${m.t}</span><span>${m.w}</span></div>
+    <div class="bar before"><div class="s" style="width:${pct(m.b[0],m.max)}%"></div>${m.b[1]>m.b[0]?`<div class="r" style="width:${pct(m.b[1]-m.b[0],m.max)}%"></div>`:''}<em>${m.bl}</em></div>
+    <div class="bar after"><div class="s" style="width:${pct(m.a,m.max)}%"></div><em>${m.al}</em></div></div>`).join('');
+  const els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+    els.forEach(el=>io.observe(el));
+  } else els.forEach(el=>el.classList.add('in'));
+  document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.closest('.cc').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}));
+}
+</script>
+</body>
+</html>
